@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background-color: #ff8c42;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 100 100'%3E%3Cg fill='%23ffb37a'%3E%3Cellipse cx='50' cy='65' rx='18' ry='15'/%3E%3Ccircle cx='32' cy='42' r='8'/%3E%3Ccircle cx='46' cy='30' r='8'/%3E%3Ccircle cx='62' cy='30' r='8'/%3E%3Ccircle cx='76' cy='42' r='8'/%3E%3C/g%3E%3C/svg%3E");
+
+    background-repeat: repeat;
+    background-size: 80px 80px;
+}
+
+header,nav,footer,main {
+    width: 90%;
+    margin: auto;
+    border-radius: 50px;
+    
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border: 2px solid #333;
+    padding: 20px;
+    margin-top: 20px;
+    background: white;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+nav {
+    border: 2px solid #333;
+    background: white;
+    margin: 10px auto;
+    padding: 15px;
+    text-align: center
+}
+
+nav a {
+    margin: 0 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold
+}
+
+main {
+    border: 2px solid #333;
+    background: white;
+    padding: 20px;
+    min-height: 500px
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px
+}
+
+.card {
+    background: #63d7df;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 5px 5px 5px 5px #888888;
+
+}
+
+.card img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover
+}
+
+.about-grid,
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px
+}
+
+.box {
+    background: #ddd;
+    padding: 10px;
+    text-align: center;
+    min-height: 200px;
+
+    
+}
+
+.cyan {
+    background: #63d7df
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px
+    
+}
+
+input,
+textarea {
+    padding: 10px
+}
+
+footer {
+    border: 2px solid #333;
+    background: white;
+    padding: 20px;
+    margin: 15px auto
+}
+.logoimg{
+    width: 100px;
+    height: 100px;
+}
+
+.box img{
+    width: 350px;
+    height: 240px;
+}
